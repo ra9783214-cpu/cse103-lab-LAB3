@@ -1,4 +1,3 @@
-
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
 ![Last Commit](https://img.shields.io/github/last-commit/ra9783214-cpu/cse103-lab-LAB3)
@@ -18,8 +17,8 @@ cse103-lab-LAB3/
 |
 |-- README.md
 |-- MARKDOWN_GUIDE.md
-|-- CHANGELOG.md
 |-- main.py
+|-- hello.py
 |-- .gitignore
 ```
 
@@ -30,7 +29,43 @@ cse103-lab-LAB3/
 | Git initialisation | Completed |
 | Meaningful commits | Completed |
 | Remote push / pull | Completed |
+| Markdown docs | Completed |
 
-# cse103-lab-LAB3
-CSE103 Lab 3 - GitHub Collaboration and Markdown Documentation
->>>>>>> 916d6692181323ab94462f356668f388b718a1c0
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ra9783214-cpu/cse103-lab-LAB3.git
+```
+
+Navigate to the project:
+
+```bash
+cd cse103-lab-LAB3
+```
+
+Run the Python program:
+
+```bash
+python main.py
+```
+
+## Key Learning Outcomes
+
+- Configured Git identity and initialised local repositories.
+- Created meaningful commits.
+- Pushed and pulled changes using GitHub.
+- Learned to create structured Markdown documentation.
+- Understood basic API interaction concepts.
+
+## References
+
+- [Pro Git Book](https://git-scm.com/book/en/v2)
+- [GitHub Skills](https://skills.github.com/)
+- [Markdown Guide](https://www.markdownguide.org/)
+
+---
+
+**Course:** CSE103  
+**University:** K.R. Mangalam University, Gurugram
