@@ -1,3 +1,4 @@
+
 # CSE103 Lab — LAB 3: GitHub Collaboration & API Interaction
 
 ![Last Commit](https://img.shields.io/github/last-commit/ra9783214-cpu/cse103-lab-LAB3)
@@ -30,3 +31,6 @@ cse103-lab-LAB3/
 | Meaningful commits | Completed |
 | Remote push / pull | Completed |
 
+# cse103-lab-LAB3
+CSE103 Lab 3 - GitHub Collaboration and Markdown Documentation
+>>>>>>> 916d6692181323ab94462f356668f388b718a1c0
